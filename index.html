@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Tagihan Kontrakan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <h1 class="navbar-title">Sistem Tagihan Kontrakan</h1>
+            <ul class="navbar-menu">
+                <li><a href="#" class="nav-link active" data-page="tenant-page">Database Penyewa</a></li>
+                <li><a href="#" class="nav-link" data-page="billing-page">Penagihan</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Halaman Database Penyewa -->
+    <div id="tenant-page" class="page active">
+        <div class="container">
+            <section class="tenant-manager">
+                <div class="form-card">
+                    <div class="form-header">
+                        <h2>👥 Database Penyewa</h2>
+                        <p class="form-subtitle">Kelola data penyewa dengan mudah</p>
+                    </div>
+                    <form id="tenantForm" class="tenant-form">
+                        <div class="form-group">
+                            <label for="newTenantName">👤 Nama Penyewa</label>
+                            <input type="text" id="newTenantName" placeholder="Masukkan nama penyewa" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="newTenantPhone">📱 Nomor WhatsApp</label>
+                            <input type="text" id="newTenantPhone" placeholder="Contoh: 6281234567890" required>
+                            <small class="helper-text">Format internasional (contoh: 62 untuk Indonesia)</small>
+                        </div>
+
+                        <button type="submit" class="btn-submit">+ Simpan Penyewa</button>
+                    </form>
+                </div>
+
+                <div class="table-card">
+                    <div class="table-header">
+                        <h3>📋 Daftar Penyewa Terdaftar</h3>
+                    </div>
+                    <div class="table-wrapper">
+                        <table id="tenantList" class="tenant-table">
+                            <thead>
+                                <tr>
+                                    <th>No</th>
+                                    <th>Nama Penyewa</th>
+                                    <th>Nomor WhatsApp</th>
+                                    <th>Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tenantTableBody">
+                                <tr><td colspan="4" class="no-data">Belum ada data penyewa.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="table-hint">💡 Klik nama penyewa untuk langsung membuat tagihan. Gunakan edit atau hapus untuk mengelola data.</p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Halaman Penagihan -->
+    <div id="billing-page" class="page">
+        <div class="container">
+            <form id="billForm" class="bill-form">
+                <div class="form-header">
+                    <h2>📋 Form Penagihan</h2>
+                    <p class="form-subtitle">Isi data tagihan dan kirim notifikasi via WhatsApp</p>
+                </div>
+
+                <div class="form-group">
+                    <label for="tenantName">👤 Nama Penyewa</label>
+                    <input type="text" id="tenantName" placeholder="Masukkan nama penyewa" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="amount">💰 Jumlah Tagihan (Rp)</label>
+                    <input type="text" id="amount" placeholder="Rp 1.000.000" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="month">📅 Bulan</label>
+                    <input type="text" id="month" placeholder="Contoh: Mei 2026" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">📱 Nomor WhatsApp</label>
+                    <input type="text" id="phone" placeholder="Contoh: 6281234567890" required>
+                    <small class="helper-text">Gunakan format internasional (contoh: 62 untuk Indonesia)</small>
+                </div>
+
+                <button type="submit" class="btn-submit">✓ Kirim Pesan WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

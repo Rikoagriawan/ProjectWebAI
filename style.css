@@ -1,0 +1,365 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: #25d366;
+    padding: 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-title {
+    color: white;
+    margin: 0;
+    font-size: 24px;
+}
+
+.navbar-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    cursor: pointer;
+    display: block;
+}
+
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.nav-link.active {
+    background-color: rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+}
+
+.page {
+    display: none;
+    padding: 20px 0;
+    min-height: calc(100vh - 70px);
+}
+
+.page.active {
+    display: block;
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 520px;
+    margin: 20px auto;
+}
+
+/* Card Components */
+.form-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f9fffc 100%);
+    border: 1px solid #e8f5e9;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(37, 211, 102, 0.08);
+}
+
+.table-card {
+    background: #ffffff;
+    border: 1px solid #e8f5e9;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(37, 211, 102, 0.08);
+}
+
+.form-header {
+    margin-bottom: 24px;
+    text-align: center;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 16px;
+}
+
+.table-header {
+    margin-bottom: 16px;
+}
+
+.form-header h2,
+#billing-page .form-header h2 {
+    font-size: 26px;
+    color: #25d366;
+    margin: 0 0 8px 0;
+}
+
+.table-header h3 {
+    font-size: 18px;
+    color: #333;
+    margin: 0;
+}
+
+
+.tenant-manager {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.tenant-form {
+    display: flex;
+    flex-direction: column;
+}
+
+#tenant-page h2 {
+    font-size: 28px;
+    color: #25d366;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+#tenant-page .form-subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+    margin-top: 0;
+}
+
+.tenant-list-container {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #f0f0f0;
+}
+
+.table-hint {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #666;
+    text-align: center;
+}
+
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px;
+    background-color: #25d366;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #128c7e;
+}
+
+.tenant-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tenant-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    background-color: #fafafa;
+}
+
+.tenant-list button {
+    margin-left: 8px;
+    padding: 4px 8px;
+    font-size: 14px;
+}
+
+.tenant-list .tenant-name {
+    cursor: pointer;
+    color: #333;
+    flex-grow: 1;
+}
+
+.hint {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Tabel Penyewa */
+.table-wrapper {
+    overflow-x: auto;
+    margin-bottom: 15px;
+}
+
+.tenant-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.tenant-table thead {
+    background: linear-gradient(135deg, #25d366 0%, #1fb956 100%);
+    color: white;
+}
+
+.tenant-table th {
+    padding: 14px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.tenant-table tbody tr {
+    border-bottom: 1px solid #f0f0f0;
+    transition: background-color 0.2s ease;
+}
+
+.tenant-table tbody tr:hover {
+    background-color: #f8fff9;
+}
+
+.tenant-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.tenant-table td {
+    padding: 14px 16px;
+    font-size: 14px;
+    color: #333;
+}
+
+.td-no {
+    color: #999;
+    font-weight: 500;
+    width: 40px;
+}
+
+.tenant-name-link {
+    color: #25d366;
+    text-decoration: none;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tenant-name-link:hover {
+    color: #1fb956;
+    text-decoration: underline;
+}
+
+.td-phone {
+    color: #666;
+    font-family: 'Courier New', monospace;
+}
+
+.td-action {
+    display: flex;
+    gap: 6px;
+}
+
+.btn-action {
+    padding: 6px 10px;
+    font-size: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+    font-weight: 500;
+}
+
+.btn-edit {
+    background-color: #e3f2fd;
+    color: #1976d2;
+}
+
+.btn-edit:hover {
+    background-color: #bbdefb;
+    transform: translateY(-1px);
+}
+
+.btn-delete {
+    background-color: #ffebee;
+    color: #d32f2f;
+}
+
+.btn-delete:hover {
+    background-color: #ffcdd2;
+    transform: translateY(-1px);
+}
+
+.no-data {
+    text-align: center;
+    color: #999;
+    padding: 30px 16px !important;
+    font-style: italic;
+}
+
+/*Untuk penyesuai radius layar device*/
+@media (max-width: 768px) {
+    .hero{
+        flex-direction: column;
+        text-align: center;
+        padding-top: 8rem;
+    }
+
+    .hero-content{
+        padding-right: 0;
+        margin-bottom: 3rem;
+    }
+    
+    .profile-img {
+        width: 280px;
+        height: 280px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+        padding-left: 2rem;
+    }
+}
